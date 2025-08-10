@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# IDE files
+.vscode/
+
+# Project-specific files
+faiss_index.bin
+
+.env
